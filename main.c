@@ -1,23 +1,27 @@
 # include <stdio.h>
 
-int max(int a , int b){
-    if (a > b){
+int max(int a , int b , int d){
+    if (a > b ){
         return a;
-    } else {
+    } else if (b > d){
         return b;
+    } else {
+        return d;
+}
+}
+    int min(int x, int y, int z){
+        if (x < y ){
+            return x;
+        } else if ( y < z ){
+            return y;
+        } else {
+            return z;
     }
 }
-    int min(int x, int y){
-        if (x < y){
-            return x;
-        } else {
-            return y;
-        }
-    }
 
     int main() {
-        printf("max: %d\n",max(4,6));
-        printf("min: %d\n",min(7,9));
+        printf("max: %d\n",max(4,6,9));
+        printf("min: %d\n",min(7,9,8));
        
      return 0;
     
